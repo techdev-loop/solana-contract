@@ -1,0 +1,42 @@
+{
+    "name": "wallet-registry-solana",
+    "version": "0.1.0",
+    "description": "Solana smart contract for multi-chain wallet registry",
+    "scripts": {
+      "build": "anchor build",
+      "deploy:devnet": "anchor deploy --provider.cluster devnet",
+      "deploy:mainnet": "anchor deploy --provider.cluster mainnet-beta",
+      "test": "anchor test",
+      "keypair:generate": "node scripts/generate-keypair.js",
+      "keypair:from-env": "node scripts/keypair-from-env.js",
+      "keypair:get": "node scripts/get-publickey.js",
+      "keypair:get:web3": "node scripts/get-publickey-web3.js",
+      "initialize": "node scripts/initialize.js",
+      "initialize:ts": "ts-node scripts/initialize.ts",
+      "initialize:registry": "node scripts/initialize-registry.js",
+      "initialize:registry:usdt": "ts-node scripts/initialize-registry-usdt.ts",
+      "check:registry": "node scripts/check-registry.js",
+      "deploy:script": "./scripts/deploy.sh",
+      "deploy:cli": "./scripts/deploy-solana-cli.sh"
+    },
+    "keywords": [
+      "solana",
+      "anchor",
+      "blockchain",
+      "smart-contract"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+      "@solana/web3.js": "^1.87.6",
+      "@coral-xyz/anchor": "^0.32.1",
+      "@solana/spl-token": "^0.4.8",
+      "dotenv": "^16.6.1"
+    },
+    "devDependencies": {
+      "typescript": "^5.0.0",
+      "ts-node": "^10.9.1",
+      "@types/node": "^20.0.0"
+    }
+  }
+  
